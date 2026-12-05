@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.9 — 2026-12-05
+
+- Only the inline suggestion after the cursor is greyed out. Before, the first characters of the
+  typed line were greyed and the end of the suggestion stayed white. Thanks to @dtjm! (#20)
+- For contributors: `make specs` gives the same result on every machine (the spec check now runs
+  in an empty folder of its own, so a full temp folder can't crowd options out), and the zsh test
+  waits long enough after Esc. Thanks to @dtjm! (#21, #22)
+
 ## 0.1.8 — 2026-11-17
 
 - Specs for AI coding agents: Codex, aider, opencode, Amp, goose and llm.
